@@ -1,0 +1,2 @@
+[16:50:00] -- Error -- Suspended not verified account - 2, sum per day 100199.99/30000
+[16:51:00] -- Error -- Suspended not verified account - 2, sum per day 100199.99/30000
